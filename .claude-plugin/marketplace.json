@@ -87,6 +87,14 @@
       "source": "./gotify"
     },
     {
+      "name": "grill",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "author": {
+        "name": "wmy2981"
+      },
+      "source": "./grill"
+    },
+    {
       "name": "img-recog",
       "description": "Image recognition via OpenAI-compatible vision models. Triggered when user asks to \"look at\", \"see\", \"describe\", or \"read text from\" an image. Replaces the built-in `read` tool for images when multimodal is unavailable.",
       "author": {

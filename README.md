@@ -37,6 +37,7 @@ claude plugin install skill-name@wmy-skills
 | `fun-asr/` | Alibaba Cloud Fun-ASR speech recognition | 阿里云百炼 Fun-ASR 语音识别 |
 | `gaozhong-english-answer-parser/` | Gaozhong English exam answer extraction | 高中英语试卷答案提取 |
 | `gotify/` | Gotify push notification and management API | Gotify 推送通知和管理API |
+| `grill/` | Relentless design-tree interview to stress-test a plan, decision, or idea | 设计树式连环追问，压力测试方案、决策与想法 |
 | `img-recog/` | Image recognition via vision models | 图片识别（视觉模型） |
 | `linkgo/` | LinkGo v3 navigation page management | LinkGo v3 导航页管理 |
 | `mimo-tts/` | MiMo-V2.5-TTS speech synthesis | MiMo-V2.5-TTS 语音合成 |
