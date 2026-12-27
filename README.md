@@ -33,6 +33,7 @@ npx skills add wmy2981/skills -s <name>
 | [`grill`](skills/grill/README.md) | Relentless design-tree interview to stress-test a plan, decision, or idea | 设计树式连环追问，压力测试方案、决策与想法 |
 | [`im-text`](skills/im-text/README.md) | Format content into plain-text messages ready to paste into IM apps | 将内容整理为可直接复制发送到 IM 的纯文本消息 |
 | [`img-recog`](skills/img-recog/README.md) | Image recognition via vision models | 图片识别（视觉模型） |
+| [`ld246-cli`](skills/ld246-cli/README.md) | Full-lifecycle guide for 88250/ld246-cli (install, token setup, LD246 & Liuyun CLI usage) | 链滴与流云官方 Go CLI（ld246-cli）安装、配置与调用全链路 |
 | [`linkgo`](skills/linkgo/README.md) | LinkGo v3 navigation page management | LinkGo v3 导航页管理 |
 | [`mimo-tts`](skills/mimo-tts/README.md) | MiMo-V2.5-TTS speech synthesis | MiMo-V2.5-TTS 语音合成 |
 | [`personal-siyuan-standards`](skills/personal-siyuan-standards/README.md) | Personal SiYuan note standards — placement routing & tagging conventions | 个人思源笔记规范（位置映射与标签约定） |
