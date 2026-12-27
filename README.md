@@ -31,6 +31,7 @@ npx skills add wmy2981/skills -s <name>
 | [`gaozhong-english-answer-parser`](skills/gaozhong-english-answer-parser/README.md) | Gaozhong English exam answer extraction | 高中英语试卷答案提取 |
 | [`gotify`](skills/gotify/README.md) | Gotify push notification and management API | Gotify 推送通知和管理 API |
 | [`grill`](skills/grill/README.md) | Relentless design-tree interview to stress-test a plan, decision, or idea | 设计树式连环追问，压力测试方案、决策与想法 |
+| [`im-text`](skills/im-text/README.md) | Format content into plain-text messages ready to paste into IM apps | 将内容整理为可直接复制发送到 IM 的纯文本消息 |
 | [`img-recog`](skills/img-recog/README.md) | Image recognition via vision models | 图片识别（视觉模型） |
 | [`linkgo`](skills/linkgo/README.md) | LinkGo v3 navigation page management | LinkGo v3 导航页管理 |
 | [`mimo-tts`](skills/mimo-tts/README.md) | MiMo-V2.5-TTS speech synthesis | MiMo-V2.5-TTS 语音合成 |
