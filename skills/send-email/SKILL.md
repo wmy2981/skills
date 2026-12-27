@@ -7,7 +7,7 @@ metadata:
 
 # Send Email Skill
 
-Send emails via SMTP from Claude Code. Supports plain text, HTML, attachments, and template-based workflow.
+Send emails via SMTP. Supports plain text, HTML, attachments, and template-based workflow.
 
 ## Execution Rule
 
@@ -105,7 +105,7 @@ mapping lives in a user-editable YAML file:
 | `EMAIL_PORT` | `465` | SMTP server port |
 | `EMAIL_USER` | — | Sender email address |
 | `EMAIL_AUTH` | — | SMTP password / app token |
-| `EMAIL_NAME` | `ClaudeCode` | Sender display name |
+| `EMAIL_NAME` | `Agent` | Sender display name |
 
 ## On Error
 

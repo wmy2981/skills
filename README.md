@@ -4,23 +4,11 @@ Agent Skills Collection
 
 ### Npx Skills
 
-[![Install with npx skills](https://img.shields.io/badge/Install%20with-npx%20skills-5B8DEF?logo=anthropic)](https://skills.sh/wmy2981/skills)
+[![Install with npx skills](https://img.shields.io/badge/Install%20with-npx%20skills-5B8DEF?logo=vercel)](https://skills.sh/wmy2981/skills)
 
 ```bash
 npx skills add wmy2981/skills --all
-npx skills add wmy2981/skills -s <name> 
-```
-
-### Claude Code Plugin
-
-This repo is also a Claude Code plugin marketplace — each skill installs as its own plugin:
-
-```bash
-# register the marketplace once
-claude plugin marketplace add https://github.com/wmy2981/skills
-
-# install a single skill plugin (repeatable)
-claude plugin install skill-name@wmy-skills
+npx skills add wmy2981/skills -s <name>
 ```
 
 ## 技能列表 | Skills
@@ -42,7 +30,7 @@ claude plugin install skill-name@wmy-skills
 | `linkgo/` | LinkGo v3 navigation page management | LinkGo v3 导航页管理 |
 | `mimo-tts/` | MiMo-V2.5-TTS speech synthesis | MiMo-V2.5-TTS 语音合成 |
 | `personal-siyuan-standards/` | Personal SiYuan note standards — placement routing & tagging conventions | 个人思源笔记规范（位置映射与标签约定） |
-| `scanned-pdf-to-epub/` | Scanned PDF to readable EPUB conversion (OCR by Claude vision) | 扫描版 PDF 转可读 EPUB（Claude 视觉识别） |
+| `scanned-pdf-to-epub/` | Scanned PDF to readable EPUB conversion (OCR by vision subagent) | 扫描版 PDF 转可读 EPUB（视觉子代理识别） |
 | `send-email/` | SMTP email sending | SMTP 邮件发送 |
 | `wake-on-lan/` | Wake-on-LAN remote wake-up | 远程唤醒局域网计算机 |
 | `zurl/` | Zurl short link service management | Zurl 短链接服务管理 |

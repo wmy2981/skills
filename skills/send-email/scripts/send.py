@@ -5,7 +5,7 @@ Environment:
   EMAIL_PORT - SMTP port (default 465)
   EMAIL_USER - SMTP username
   EMAIL_AUTH - SMTP password
-  EMAIL_NAME - Sender display name (default "ClaudeCode")
+  EMAIL_NAME - Sender display name (default "Agent")
 
 Usage:
   send.py <to> <subject> --text <body>
@@ -57,7 +57,7 @@ def get_config():
         "port": int(os.environ.get("EMAIL_PORT", "465")),
         "user": os.environ.get("EMAIL_USER", ""),
         "password": os.environ.get("EMAIL_AUTH", ""),
-        "sender_name": os.environ.get("EMAIL_NAME") or "ClaudeCode",
+        "sender_name": os.environ.get("EMAIL_NAME") or "Agent",
     }
 
 

@@ -22,7 +22,6 @@ Thumbs.db
 .test/
 
 .agents/
-.claude/
-CLAUDE.local.md
+AGENTS.local.md
 
 local/
