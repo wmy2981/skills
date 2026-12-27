@@ -2,6 +2,8 @@
 name: plain-print-pdf
 description: 生成无彩色、无背景、默认朴素样式的黑白打印友好型 PDF 样式规范（仅通过斜杠命令显式调用）。
 disable-model-invocation: true
+metadata:
+  skill_version: "1.0.0"
 ---
 
 # 黑白朴素打印 PDF 样式规范

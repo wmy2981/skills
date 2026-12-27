@@ -67,7 +67,7 @@
 - 必须包含合法的 YAML frontmatter：
   - `name`（必填）：小写字母、数字与连字符，必须与目录名完全一致。
   - `description`（必填）：简洁说明功能与触发时机（不超过 1024 字符）。
-  - `metadata.skill_version`（可选）：有实质改动时按需更新，不做强制逐提交递增要求。
+  - `metadata.skill_version`（必填）：SemVer 版本号字符串（如 `"1.0.0"`）。每个加入仓库的 skill 都必须具备版本号，且对 skill 内容做变更时同步递增版本号，以配合 `npx skills update` 追踪更新（注意勿误缩进到 `description: >-` 块内）。
 - 正文保持精炼（建议控制在 500 行内），大篇幅接口说明、提示词模板或样例放入 `references/` 按需读取。
 - 脚本类 skill 建议在靠前位置声明**直接执行原则**：直接运行命令，出错后再排查依赖或配置，避免无意义的前置检查。
 
@@ -83,7 +83,7 @@
 
 ## 轻量开发流程
 
-1. 在 `skills/<skill-name>/` 中新增或修改 skill 内容。
+1. 在 `skills/<skill-name>/` 中新增或修改 skill 内容，确保 `SKILL.md` 的 `metadata.skill_version` 已设置或按 SemVer 递增。
 2. 同步维护子项目的 `README.md` 与 `AGENTS.md`；增删 skill 时更新根目录 `README.md` 索引表。
 3. 按类型执行最小必要验证：
    - **发现检查**（结构变更时）：`npx skills add . --list`
