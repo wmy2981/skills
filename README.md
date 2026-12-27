@@ -35,6 +35,7 @@ npx skills add wmy2981/skills -s <name>
 | [`linkgo`](skills/linkgo/README.md) | LinkGo v3 navigation page management | LinkGo v3 导航页管理 |
 | [`mimo-tts`](skills/mimo-tts/README.md) | MiMo-V2.5-TTS speech synthesis | MiMo-V2.5-TTS 语音合成 |
 | [`personal-siyuan-standards`](skills/personal-siyuan-standards/README.md) | Personal SiYuan note standards — placement routing & tagging conventions | 个人思源笔记规范（位置映射与标签约定） |
+| [`plain-print-pdf`](skills/plain-print-pdf/README.md) | Plain black-and-white print-friendly PDF styling specification | 黑白朴素打印友好型 PDF 样式规范 |
 | [`scanned-pdf-to-epub`](skills/scanned-pdf-to-epub/README.md) | Scanned PDF to readable EPUB conversion (OCR by vision subagent) | 扫描版 PDF 转可读 EPUB（视觉子代理识别） |
 | [`send-email`](skills/send-email/README.md) | SMTP email sending | SMTP 邮件发送 |
 | [`wake-on-lan`](skills/wake-on-lan/README.md) | Wake-on-LAN remote wake-up | 远程唤醒局域网计算机 |
